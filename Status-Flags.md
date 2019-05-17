@@ -83,6 +83,7 @@ Unlike bits 5 and 4, bit 3 actually exists in P, even though it doesn't affect t
 
 == External links ==
 *[http://forums.nesdev.com/viewtopic.php?p=64224#p64224 koitsu's explanation]
+*[https://wiki.nesdev.com/w/index.php/Status_flags]
 
 === References ===
 <references/>
