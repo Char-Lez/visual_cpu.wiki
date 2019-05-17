@@ -13,7 +13,7 @@ Is $02xx->heap
 Is user memory<-$F6xx
 
 **VIDEO**
-Is $F7xx - $FAxx
+Is $F8xx - $FAxx
 Mapped memory is from $F700 to $FACO
 Cursor horizontal is at $FAFE
 Cursor vertical is at $FAFF
